@@ -4,7 +4,7 @@
 
 # AIJIAZI HOUSAIYIN
 
-[GitHub username](https://github.com/aji-bot313) · Student
+[aji-bot313](https://github.com/aji-bot313) · Student
 
 <a href="https://aji-bot313.github.io/">
   <img src="https://img.shields.io/badge/OPEN_MY_INTERACTIVE_PORTFOLIO-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Open my interactive portfolio" />
