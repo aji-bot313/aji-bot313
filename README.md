@@ -7,9 +7,6 @@
 [aji-bot313](https://github.com/aji-bot313) · Student
 
 <a href="https://aji-bot313.github.io/">
-  <img src="https://img.shields.io/badge/OPEN_MY_INTERACTIVE_PORTFOLIO-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Open my interactive portfolio" />
-</a>
-
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
