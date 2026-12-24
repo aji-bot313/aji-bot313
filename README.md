@@ -24,7 +24,6 @@
 - **Skills:** Java, C++, JavaScript (languages found in my public repositories)
 - **Learning now:** Not specified
 - **Email:** [aijiazihousaiyin1020@gmail.com](mailto:aijiazihousaiyin1020@gmail.com)
-- **Contact:** [Email](mailto:aijiazihousaiyin1020@gmail.com)
 
 <details>
   <summary><strong>Skills</strong></summary>
