@@ -22,7 +22,6 @@
 - **GitHub:** [@aji-bot313](https://github.com/aji-bot313)
 - **Role:** Student
 - **Skills:** Java, C++, JavaScript (languages found in my public repositories)
-- **Learning now:** Not specified
 - **Email:** [aijiazihousaiyin1020@gmail.com](mailto:aijiazihousaiyin1020@gmail.com)
 
 <details>
